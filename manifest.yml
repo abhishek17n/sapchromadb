@@ -1,0 +1,12 @@
+---
+applications:
+  - name: rag-chroma-hf
+    memory: 1024M
+    disk_quota: 2048M
+    instances: 1
+    buildpacks:
+      - python_buildpack
+    command: python rag.py
+    env:
+      PYTHONUNBUFFERED: true
+      CHROMA_TELEMETRY: "false"

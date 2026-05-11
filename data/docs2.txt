@@ -1,0 +1,5 @@
+ChromaDB is a local-first open-source vector database.
+Retrieval Augmented Generation improves LLM accuracy using external knowledge.
+Sentence Transformers provide high-quality text embeddings.
+Hugging Face hosts thousands of open-source embedding models.
+the name of employee is abhishek

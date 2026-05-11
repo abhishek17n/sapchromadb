@@ -1,0 +1,40 @@
+Questions from Julian ?
+•	Security Concerns:
+o	Direct connection to Vertex:
+	today’s setup for x55/x94 to Vertex (direct via RFC through SIC component)
+o	Is SIC also a part if it is an oData-based connection (as proposed in the document)?
+
+[ Our Questions ] 
+Security for a direct S/4HANA to Vertex OData API integration is handled through encrypted communication via HTTPS (SSL/TLS), authentication (Basic or OAuth 2.0), and CSRF protection. Communication users are typically secured using credentials stored in SAP Integration Suite
+
+1. what is authentication mechanism for all forms of Vertex offering ?
+		a. OData API
+		b. BTP 
+		c. BAPI/RFC - most popular ?
+2. Can vertex support custom integration with S4 hana or is it limited to standard , If yes how change management in vertex is applicable/applied
+3. What is vertex SIC setup  ?  Whether vertex SIC set up is feasible with RISE in SAP
+4. Certificate based authentication , Is it supported in vertex ?
+
+
+
+Questions from Julian ?
+o	Is a direct connection also in line with our security guidelines?
+•	File Transfer:
+o	For VAT compliance report file-based integration is needed
+o	We need frequency and file size estimate as those are crucial for architecture decision: CI vs. sMFT
+
+BA- Ask fahad
+
+•	Direct connection vs. BTP pass-through
+o	Pros and cons to be provided and documented in the strategy document
+o	Comments added in the document need to be resolved
+Direct 
+Pros:---------------------------------------------------------------------------------------------------
+1. SAP S/4HANA natively supports direct OData communication with Vertex
+Vertex provides certified, SAP-approved, real-time OData APIs designed to be consumed directly by S/4HANA without middleware
+No mapping, message transformation, orchestration, or protocol conversion is required, and hence CPI would add no functional value
+
+2. Realtime, High volume,
+3. Upgrade - Vertex ships content and fixes aliged with SaP release 
+4. Proven - with RFC+Vertex accelarator / SIC handling protocol translation , mapping, logging. error management
+
